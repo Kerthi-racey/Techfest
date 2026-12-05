@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechFest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>TechFest</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#events">Events</a>
+      <a href="#register">Register</a>
+      <button id="themeButton" type="button">Dark mode</button>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h2>Learn. Compete. Have Fun.</h2>
+    <p>A one-day technical festival for college students.</p>
+    <a href="#register" class="hero-button">Register Now</a>
+  </div>
+
+  <main>
+    <section id="about">
+      <h2>About the Fest</h2>
+      <p>TechFest is a one-day technical festival at Your College, where students learn, compete and have fun.</p>
+    </section>
+
+    <section id="events">
+      <h2>Events</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Coding Contest</h3>
+          <p>Solve programming problems.</p>
+        </div>
+        <div class="card">
+          <h3>Web Design</h3>
+          <p>Build a web page in one hour.</p>
+        </div>
+        <div class="card">
+          <h3>Tech Quiz</h3>
+          <p>Test your computer knowledge.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="register">
+      <h2>Register</h2>
+      <form id="registerForm">
+        <label for="name">Name</label>
+        <input type="text" id="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+
+        <label for="event">Event</label>
+        <select id="event" required>
+          <option value="">Choose an event</option>
+          <option>Coding Contest</option>
+          <option>Web Design</option>
+          <option>Tech Quiz</option>
+        </select>
+
+        <button type="submit">Register</button>
+      </form>
+      <p id="formResult" role="status"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>TechFest - College Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
